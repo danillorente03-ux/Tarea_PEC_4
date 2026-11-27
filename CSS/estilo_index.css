@@ -114,33 +114,35 @@ h2{
 .muestras-proyectos{
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 3.5fr);
+    /* Proporciones originales: 4:3, 4:5 y 1:1; misma altura en la fila. */
+    grid-template-columns: minmax(0, 20fr) minmax(0, 12fr) minmax(0, 15fr);
     gap: 40px;
 }
 .trabajo{
-    height: aspect-ratio;
+    height: auto;
+    overflow: hidden;
     border-radius: 9px;
     background-color: #ddd;
+    transition: transform 0.2s ease;
+    transform-origin: center;
+}
+.proyectos .trabajo:hover{
+    transform: scale(1.03);
+}
+@media (prefers-reduced-motion: reduce){
+    .proyectos .trabajo{
+        transition: none;
+    }
+    .proyectos .trabajo:hover{
+        transform: none;
+    }
 }
 .trabajo img{
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
     border-radius: 9px;
-    transition: transform 0.2s ease;
-    transform-origin: center;
-}
-.proyectos .trabajo img:hover{
-    transform: scale(1.03);
-}
-@media (prefers-reduced-motion: reduce){
-    .proyectos .trabajo img{
-        transition: none;
-    }
-    .proyectos .trabajo img:hover{
-        transform: none;
-    }
 }
 .proyecto h3{
     margin-top: 15px;
@@ -314,9 +316,6 @@ h2{
     .muestras-proyectos .proyecto:not(:first-child){
         display: none;
     }
-    .trabajo{
-        height: 400px;
-    }
     .proyecto h3{
         font-size: 20px;
     }
@@ -383,9 +382,6 @@ h2{
     }
     .explorar-portfolio{
         align-self: start;
-    }
-    .trabajo{
-        height: 340px;
     }
     .trabajo h3{
         font-size: 20px;
