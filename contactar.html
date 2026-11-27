@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/estilo_general.css">
+    <link rel="stylesheet" href="CSS/estilo_contactar.css">
+    <script defer src="js/funciones.js"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Manrope&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <p class="logo">Daniel Llorente</p>
+        <button class="abrir">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+            <button class="cerrar">×</button>
+            <ul>
+                <li><a href="index.html"><span>Inicio</span></a></li>
+                <li><a href="index_proyectos.html">Proyectos</a></li>
+                <li><a href="index_sobre_mi.html">Sobre mí</a></li>
+                <li><a href="index_contactar.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section class="contenedor">
+        <h1><span>¿</span>Hablamos<span>?</span></h1>
+        <p>Cuéntame la idea, el reto o eso que tu marca necesita resolver. Empezamos por una conversación.</p>
+    </section>
+
+    <section class="contacto-seccion">
+        <aside class="contacto-directo">
+            <div class="contacto-datos">
+                <h2>CONTACTO DIRECTO</h2>
+                <a class="contacto-correo" href="#">danillorente03@alumnos.cei.es</a>
+                <a href="https://www.linkedin.com/in/daniel-llorente-espada-631416264/">LinkedIn</a>
+                <a href="https://www.instagram.com/_danillorente21/">Instagram</a>
+            </div>
+            <div class="contacto-intro">
+                <h3>PARA EMPEZAR</h3>
+                <p>Cuéntame tus objetivos, plazos y necesidades. Si tienes referencias, también puedes compartirlas conmigo.</p>
+            </div>
+        </aside>
+        <div class="contacto-formulario">
+            <p class="contacto-etiqueta">TU PROYECTO</p>
+            <h2>Cuéntame un poco más</h2>
+            <p class="contacto-ayuda">Los campos marcados son necesarios para responderte.</p>
+            <form action="#" method="post">
+                <div class="campos-dos-columnas">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" autocomplete="given-name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Apellidos</label>
+                        <input id="apellidos" name="apellidos" type="text" placeholder="Escribe tus apellidos" autocomplete="family-name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input id="correo" name="correo" type="email" placeholder="nombre@correo.com" autocomplete="email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="empresa">Empresa</label>
+                        <input id="empresa" name="empresa" type="text" placeholder="Nombre de la empresa" autocomplete="organization">
+                    </div>
+                </div>
+                <div class="campo campo-ancho">
+                    <label for="tipo-proyecto">Tipo de proyecto</label>
+                    <select id="tipo-proyecto" name="tipo-proyecto" required>
+                        <option value="" selected disabled>Selecciona o describe el servicio que te interesa</option>
+                        <option value="diseno-grafico">Diseño gráfico</option>
+                        <option value="diseno-web">Diseño web</option>
+                        <option value="marketing-digital">Marketing digital</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="campo campo-ancho">
+                    <label for="mensaje">Cuéntame sobre el trabajo que quieres realizar</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Objetivos, plazos, necesidades o cualquier detalle que pueda ayudarme a entender mejor tu proyecto." required></textarea>
+                </div>
+                <label class="privacidad" for="acepto-privacidad">
+                    <input id="acepto-privacidad" name="acepto-privacidad" type="checkbox" required>
+                    <p>He leído y acepto la política de privacidad.</p>
+                </label>
+                <button class="enviar-consulta" type="submit">Enviar consulta</button>
+            </form>
+        </div>
+    </section>
+    </main>
+    
+    <footer>
+        <div class="parte-superior">
+            <p>Tu próximo proyecto <span>empieza aquí</span></p>
+                <div class="contacto">
+                    <a href="index_contactar.html">CONTACTAR</a>
+                </div>
+        </div>
+        <div class="parte-inferior">
+            <h2>Daniel Llorente</h2>
+            <nav>
+                <a href="https://www.linkedin.com/in/daniel-llorente-espada-631416264/">Linkedin</a>
+                <a href="https://www.instagram.com/_danillorente21/">Instagram</a>
+                <a href="#">danillorente03@alumnos.cei.es</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

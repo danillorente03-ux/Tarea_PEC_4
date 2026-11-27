@@ -1,0 +1,424 @@
+.contenedor{
+    display: grid;
+    grid-template-areas: "h1 h1 img"
+        "parrafo parrafo img"
+        "ver-proyectos trabajos img";
+    grid-template-rows: auto auto auto;
+    align-content: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr);
+    gap: 20px;
+    padding: 60px;
+    background-color: #000000;
+}
+div.contenido{
+    grid-area: h1;
+}
+.contenido h1{
+    color: white;
+    font-family: "Unbounded";
+    font-size: 6rem;
+    letter-spacing: -2px;
+    line-height: 1;
+}
+div.parrafo{
+    grid-area: parrafo;
+}
+.parrafo p{
+    max-width: 850px;
+    color: #aeb2aa;
+    font-family: "Manrope";
+    font-size: 2rem;
+    line-height: 1.5;
+    padding-bottom: 50px;
+    margin-top: 20px;
+}
+div.boton-proyectos{
+    grid-area: ver-proyectos;
+}
+.boton-proyectos{
+    width: 60%;
+    height: 80px;
+    padding: 10px 20px;
+    background-color: #d9ff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+}
+.boton-proyectos a{
+    color: #000000;
+    font-size: 1.8rem;
+    text-decoration: none;
+    font-family: "Manrope";
+}
+div.trabajos{
+    grid-area: trabajos;
+}
+.trabajos{
+    width: 50%;
+    height: 80px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.trabajos a{
+    color: #fcfcfc;
+    font-size: 1.8rem;
+    text-decoration: none;
+    font-family: "Manrope";
+}
+div.slide{
+    grid-area: img;
+}
+.slide{
+    position: relative;
+    overflow: hidden;
+    background-color: antiquewhite;
+    border-radius: 35px;
+}
+.slide img{
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.proyectos{
+    padding: 60px;
+    background-color: #f5f4f1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 30px;
+}
+.proyectos-h2{
+    grid-column: 1;
+}
+h2{
+    font-family: "Unbounded";
+    font-size: 6rem;
+    overflow-wrap: anywhere;
+    color: #000000;
+    letter-spacing: -2px;
+}
+.explorar-portfolio{
+    grid-column: 2;
+    align-self: end;
+}
+.explorar-portfolio a{
+    font-family: "Manrope";
+    font-size: 20px;
+    color: #000000;
+    text-decoration: none;
+}
+.muestras-proyectos{
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 3.5fr);
+    gap: 40px;
+}
+.trabajo{
+    height: aspect-ratio;
+    border-radius: 9px;
+    background-color: #ddd;
+}
+.trabajo img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+    transition: transform 0.2s ease;
+    transform-origin: center;
+}
+.proyectos .trabajo img:hover{
+    transform: scale(1.03);
+}
+@media (prefers-reduced-motion: reduce){
+    .proyectos .trabajo img{
+        transition: none;
+    }
+    .proyectos .trabajo img:hover{
+        transform: none;
+    }
+}
+.proyecto h3{
+    margin-top: 15px;
+    font-family: "Manrope";
+    font-size: 1.5rem;
+    overflow-wrap: anywhere;
+    color: #171717;
+}
+.proyecto p{
+    margin-top: 5px;
+    font-family: "Manrope";
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+    color: #666;
+}
+.sobre-mi{
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+}
+.sobre-mi-texto{
+    align-self: center;
+    padding: 60px;
+}
+.sobre-mi h4{
+    display: inline-block;
+    padding-bottom: 20px;
+    max-width: 850px;
+    color: white;
+    font-family: 'Unbounded';
+    font-size: 3.1rem;
+    letter-spacing: -2px;
+    overflow-wrap: anywhere;
+}
+.sobre-mi h4 span{
+    color: #d9ff00;
+}
+.sobre-mi p{
+    max-width: 850px;
+    color: white;
+    font-family: 'Manrope';
+    font-size: 1.7rem;
+    line-height: 1.5;
+}
+.sobre-mi a{
+    display: inline-block;
+    padding-top: 20px;
+    color: #d9ff00;
+    font-family: 'Manrope';
+    text-decoration: none;
+    font-size: 20px;
+}
+.foto-DNI{
+    height: 806px;
+    background-color: beige;
+}
+.foto-DNI img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.preguntas-frecuentes{
+    background-color: #f5f4f1;
+    padding: 60px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 50px;
+    align-items: start;
+}
+.preguntas-frecuentes h2{
+    display: inline-block;
+    color: #000000;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 3rem;
+    letter-spacing: -2px;
+    overflow-wrap: anywhere;
+}
+.preguntas-frecuentes p{
+    color: #686d66;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+.preguntas-lista{
+    display: grid;
+    gap: 30px;
+}
+.pregunta{
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dededb;
+    border-left: 8px solid #d9ff00;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    color: #000000;
+    font-family: 'Manrope';
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    appearance: none;
+}
+.pregunta::after{
+    content: "+";
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #000000;
+    color: #d9ff00;
+    font-size: 20px;
+}
+
+/*TABLET*/
+@media screen and (max-width: 800px){
+    .contenedor{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 50px 30px;
+    }
+    .contenido,
+        .parrafo{
+        width: 100%;
+    }
+    .contenido h1{
+        font-size: 2.8rem;
+        line-height: 1;
+        text-align: center;
+    }
+    .parrafo p{
+        padding-bottom: 10px;
+        margin-top: 10px;
+        font-size: 20px;
+        text-align: center;
+    }
+    .boton-proyectos,
+        .trabajos{
+        width: 300px;
+        height: 60px;
+        justify-content: center;
+    }
+    .boton-proyectos a,
+        .trabajos a{
+        font-size: 20px;
+    }
+    .slide{
+        display: none;
+    }
+    .proyectos{
+        padding: 50px 30px;
+        gap: 20px;
+    }
+    h2{
+        font-size: 3em;
+    }
+    .explorar-portfolio a{
+        font-size: 18px;
+    }
+    .muestras-proyectos{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+    .muestras-proyectos .proyecto:not(:first-child){
+        display: none;
+    }
+    .trabajo{
+        height: 400px;
+    }
+    .proyecto h3{
+        font-size: 20px;
+    }
+    .sobre-mi{
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .sobre-mi-texto{
+        padding: 50px 30px;
+    }
+    .sobre-mi h4{
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    .sobre-mi p{
+        font-size: 20px;
+    }
+    .foto-DNI{
+        height: 455px;
+    }
+    .preguntas-frecuentes{
+        padding: 50px 30px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+    .preguntas-frecuentes h2{
+        font-size: 2.8rem;
+    }
+    .preguntas-frecuentes p{
+        font-size: 20px;
+    }
+    .preguntas-lista{
+        gap: 16px;
+    }
+    .pregunta{
+        padding: 16px;
+        font-size: 18px;
+    }
+}
+
+/*MÓVIL*/
+@media screen and (max-width: 500px){
+    .contenedor{
+        padding: 40px 20px;
+    }
+    .contenido h1{
+        font-size: 2.5rem;
+    }
+    .parrafo p{
+        font-size: 18px;
+    }
+    .boton-proyectos,
+        .trabajos{
+        width: 100%;
+        max-width: 300px;
+    }
+    .proyectos{
+        padding: 40px 20px;
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .proyectos h2,
+        .explorar-portfolio,
+        .muestras-proyectos{
+        grid-column: 1;
+    }
+    .explorar-portfolio{
+        align-self: start;
+    }
+    .trabajo{
+        height: 340px;
+    }
+    .trabajo h3{
+        font-size: 20px;
+    }
+    .sobre-mi-texto{
+        padding: 40px 20px;
+    }
+    .sobre-mi h4{
+        font-size: 2rem;
+    }
+    .sobre-mi p{
+        font-size: 18px;
+    }
+    .foto-DNI{
+        height: 390px;
+    }
+    .preguntas-frecuentes{
+        padding: 40px 20px;
+        gap: 22px;
+    }
+    .preguntas-frecuentes h2{
+        font-size: 2rem;
+    }
+    .preguntas-frecuentes p{
+        font-size: 14px;
+        text-align: center;
+    }
+    .pregunta{
+        padding: 15px;
+        font-size: 16px;
+    }
+    .pregunta::after{
+        width: 38px;
+        height: 38px;
+    }
+}
