@@ -1,6 +1,7 @@
 .contenedor{
     display: grid;
-    grid-template-areas: "h1 h1 img"
+    grid-template-areas: 
+        "h1 h1 img"
         "parrafo parrafo img"
         "ver-proyectos trabajos img";
     grid-template-rows: auto auto auto;
