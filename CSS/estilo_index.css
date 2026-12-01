@@ -85,6 +85,8 @@ div.slide{
     height: 100%;
     object-fit: cover;
 }
+
+/* Proyectos */
 .proyectos{
     padding: 60px;
     background-color: #f5f4f1;
@@ -159,6 +161,8 @@ h2{
     overflow-wrap: anywhere;
     color: #666;
 }
+
+/*SECCIÓN SOBRE MÍ*/
 .sobre-mi{
     background-color: #000000;
     display: grid;
@@ -206,6 +210,8 @@ h2{
     height: 100%;
     object-fit: cover;
 }
+
+/*SECCIÓN PREGUNTAS FRECUENTES*/
 .preguntas-frecuentes{
     background-color: #f5f4f1;
     padding: 60px;

@@ -1,4 +1,3 @@
-
 const botonAbrir = document.querySelector(".abrir");
 const botonCerrar = document.querySelector(".cerrar");
 const menu = document.querySelector("header nav");
