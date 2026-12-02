@@ -33,10 +33,11 @@ div.parrafo{
     padding-bottom: 50px;
     margin-top: 20px;
 }
-div.boton-proyectos{
+.boton-proyectos{
     grid-area: ver-proyectos;
 }
 .boton-proyectos{
+    grid-area: ver-proyectos;
     width: 60%;
     height: 80px;
     padding: 10px 20px;
@@ -132,14 +133,6 @@ h2{
 .proyectos .trabajo:hover{
     transform: scale(1.03);
 }
-@media (prefers-reduced-motion: reduce){
-    .proyectos .trabajo{
-        transition: none;
-    }
-    .proyectos .trabajo:hover{
-        transform: none;
-    }
-}
 .trabajo img{
     display: block;
     width: 100%;
@@ -151,14 +144,12 @@ h2{
     margin-top: 15px;
     font-family: "Manrope";
     font-size: 1.5rem;
-    overflow-wrap: anywhere;
     color: #171717;
 }
 .proyecto p{
     margin-top: 5px;
     font-family: "Manrope";
     font-size: 1rem;
-    overflow-wrap: anywhere;
     color: #666;
 }
 
@@ -182,9 +173,6 @@ h2{
     letter-spacing: -2px;
     overflow-wrap: anywhere;
 }
-.sobre-mi h4 span{
-    color: #d9ff00;
-}
 .sobre-mi p{
     max-width: 850px;
     color: white;
@@ -201,7 +189,7 @@ h2{
     font-size: 20px;
 }
 .foto-DNI{
-    height: 806px;
+    height: 800px;
     background-color: beige;
 }
 .foto-DNI img{
@@ -220,7 +208,7 @@ h2{
     gap: 50px;
     align-items: start;
 }
-.preguntas-frecuentes h2{
+.preguntas-intro h2{
     display: inline-block;
     color: #000000;
     font-family: 'Unbounded', sans-serif;
@@ -228,7 +216,7 @@ h2{
     letter-spacing: -2px;
     overflow-wrap: anywhere;
 }
-.preguntas-frecuentes p{
+.preguntas-intro p{
     color: #686d66;
     font-family: 'Manrope', sans-serif;
     font-size: 1.2rem;
@@ -260,7 +248,6 @@ h2{
     content: "+";
     width: 50px;
     height: 50px;
-    flex-shrink: 0;
     display: grid;
     place-items: center;
     border-radius: 50%;
@@ -278,8 +265,7 @@ h2{
         text-align: center;
         padding: 50px 30px;
     }
-    .contenido,
-        .parrafo{
+    .contenido, .parrafo{
         width: 100%;
     }
     .contenido h1{
@@ -293,14 +279,12 @@ h2{
         font-size: 20px;
         text-align: center;
     }
-    .boton-proyectos,
-        .trabajos{
+    .boton-proyectos, .trabajos{
         width: 300px;
         height: 60px;
         justify-content: center;
     }
-    .boton-proyectos a,
-        .trabajos a{
+    .boton-proyectos a, .trabajos a{
         font-size: 20px;
     }
     .slide{
@@ -320,7 +304,7 @@ h2{
         grid-template-columns: minmax(0, 1fr);
         gap: 30px;
     }
-    .muestras-proyectos .proyecto:not(:first-child){
+    .proyecto:not(:first-child){
         display: none;
     }
     .proyecto h3{
@@ -382,9 +366,7 @@ h2{
         padding: 40px 20px;
         grid-template-columns: minmax(0, 1fr);
     }
-    .proyectos h2,
-        .explorar-portfolio,
-        .muestras-proyectos{
+    .proyectos h2, .explorar-portfolio, .muestras-proyectos{
         grid-column: 1;
     }
     .explorar-portfolio{
