@@ -227,6 +227,9 @@ h2{
     gap: 30px;
 }
 .pregunta{
+    width: 100%;
+    position: relative;
+    z-index: 1;
     padding: 20px;
     background-color: white;
     border: 1px solid #dededb;
@@ -255,6 +258,38 @@ h2{
     color: #d9ff00;
     font-size: 20px;
 }
+.respuesta{
+    position: relative;
+    z-index: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    margin-top: 0px;
+    padding: 0 20px;
+    background-color: white;
+    border: 1px solid #dededb;
+    border-radius: 0 0 10px 10px;
+    align-items: center;
+    font-family: 'Manrope';
+    font-size: 1.2rem;
+    color: #000;
+    transition: 
+    max-height 0.4s ease,
+    padding 0.4s ease,
+    margin-top 0.4s ease,
+    opacity 0.3s ease,
+    transform 0.5s ease;
+}
+.item-pregunta.abierta .respuesta{
+    max-height: 300px;
+    opacity: 1;
+    transform: translateY(0);
+    margin-top: -10px;
+    padding: 30px 20px 20px;
+    border-width: 1px;
+}
+
 
 /*TABLET*/
 @media screen and (max-width: 800px){
