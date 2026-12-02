@@ -25,7 +25,6 @@
     width: 100%;
     aspect-ratio: 844 / 802;
     align-self: center;
-    overflow: hidden;
 }
 .foto-DNI img{
     display: block;
@@ -52,7 +51,6 @@
     font-family: "Unbounded";
     font-size: 3rem;
     letter-spacing: -1px;
-    overflow-wrap: anywhere;
 }
 .parrafo-segundo-contenedor{
     max-width: 850px;
@@ -120,7 +118,6 @@
     font-family: "Unbounded";
     font-size: 5rem;
     letter-spacing: -2px;
-    overflow-wrap: anywhere;
 }
 .trayectoria{
     display: grid;
@@ -195,7 +192,7 @@
     justify-content: center;
     border-top: 1px solid #888888;
 }
-.aportar .especialidades:last-child{
+.especialidades:last-child{
     border-bottom: 1px solid #888888;
 }
 .especialidades h3{
@@ -226,7 +223,6 @@
     color: #000000;
     font-family: 'Unbounded';
     font-size: 3.75rem;
-    overflow-wrap: anywhere;
 }
 .preguntas-frecuentes p{
     max-width: 700px;
@@ -234,7 +230,6 @@
     font-family: 'Manrope';
     font-size: 1.375rem;
     line-height: 1.5;
-    overflow-wrap: anywhere;
 }
 .preguntas-lista{
     display: grid;
@@ -252,11 +247,10 @@
     gap: 16px;
     color: #000000;
     font-family: 'Manrope';
-    font-size: 1.625rem;
+    font-size: 1.6rem;
     font-weight: 700;
     text-align: left;
     cursor: pointer;
-    appearance: none;
 }
 .pregunta::after{
     content: "+";
@@ -296,7 +290,7 @@
         padding: 33px;
     }
     .frase-segundo-contenedor,
-        .parrafo-segundo-contenedor{
+    .parrafo-segundo-contenedor{
         max-width: 100%;
     }
     .frase-segundo-contenedor h2{
