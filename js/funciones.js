@@ -15,4 +15,3 @@ tarjetas.forEach((tarjeta) => {
     tarjeta.classList.toggle("abierta");
   });
 });
-
