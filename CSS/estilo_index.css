@@ -11,7 +11,7 @@
     padding: 60px;
     background-color: #000000;
 }
-div.contenido{
+.contenido{
     grid-area: h1;
 }
 .contenido h1{
@@ -21,7 +21,7 @@ div.contenido{
     letter-spacing: -2px;
     line-height: 1;
 }
-div.parrafo{
+.parrafo{
     grid-area: parrafo;
 }
 .parrafo p{
@@ -32,9 +32,6 @@ div.parrafo{
     line-height: 1.5;
     padding-bottom: 50px;
     margin-top: 20px;
-}
-.boton-proyectos{
-    grid-area: ver-proyectos;
 }
 .boton-proyectos{
     grid-area: ver-proyectos;
@@ -53,10 +50,8 @@ div.parrafo{
     text-decoration: none;
     font-family: "Manrope";
 }
-div.trabajos{
-    grid-area: trabajos;
-}
 .trabajos{
+    grid-area: trabajos;
     width: 50%;
     height: 80px;
     padding: 10px 20px;
@@ -70,21 +65,49 @@ div.trabajos{
     text-decoration: none;
     font-family: "Manrope";
 }
-div.slide{
-    grid-area: img;
-}
 .slide{
+    grid-area: img;
+    min-width: 0;
+    aspect-ratio: 3 / 2;
     position: relative;
     overflow: hidden;
-    background-color: antiquewhite;
     border-radius: 35px;
+    background-color: #000;
 }
-.slide img{
+.slide-estructura{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+.slide-muestras{
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+}
+.slide-muestras img{
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.anterior,
+.siguiente{
     position: absolute;
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    top: 50%;
+    z-index: 1;
+    transform: translateY(-50%);
+    width: 20px;
+    border: none;
+    background-color: transparent;
+    color: #d9ff00;
+    cursor: pointer;
+}
+.anterior{
+    left: 1px;
+}
+.siguiente{
+    right: 1px;
 }
 
 /* Proyectos */
