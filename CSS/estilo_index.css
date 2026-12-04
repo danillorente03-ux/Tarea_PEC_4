@@ -71,7 +71,6 @@
     aspect-ratio: 3 / 2;
     position: relative;
     overflow: hidden;
-    border-radius: 35px;
     background-color: #000;
 }
 .slide-estructura{
@@ -84,15 +83,21 @@
   flex: 0 0 100%;
   min-width: 0;
   height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .slide-muestras img{
   display: block;
-  width: 100%;
+  width: auto;
   height: 100%;
+  max-width: 100%;
   object-fit: contain;
+  border-radius: 10px;
 }
 .anterior,
 .siguiente{
+    font-size: 30px;
     position: absolute;
     top: 50%;
     z-index: 1;
@@ -359,11 +364,39 @@ h2{
         font-size: 18px;
     }
     .muestras-proyectos{
-        grid-template-columns: minmax(0, 1fr);
-        gap: 30px;
+        display: grid;
+        grid-template-columns:none;
+        grid-auto-flow: column;
+        grid-auto-columns: 100%;
+        gap: 20px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
     }
-    .proyecto:not(:first-child){
+    .muestras-proyectos::-webkit-scrollbar{
         display: none;
+    }
+    .proyecto{
+        min-width: 0;
+        scroll-snap-align: start;
+    }
+    .trabajo{
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        background: transparent;
+        border-radius: 0px;
+    }
+    .trabajo img{
+        display: block;
+        width: auto;
+        height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+        border-radius: 10px;
     }
     .proyecto h3{
         font-size: 20px;
