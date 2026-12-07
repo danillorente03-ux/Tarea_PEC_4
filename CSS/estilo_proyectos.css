@@ -55,9 +55,6 @@
 .trabajo:hover .trabajo-movimiento{
     animation-play-state: paused;
 }
-.trabajo img:hover{
-    transform: scale(1.03);
-}
 .tarjeta-proyecto h3{
     margin: 10px 12px 0;
     color: #000000;
