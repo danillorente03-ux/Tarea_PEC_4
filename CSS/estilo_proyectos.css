@@ -31,38 +31,32 @@
     gap: 40px;
 }
 .trabajo{
-    display: grid;
-    gap: 10px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 9px;
 }
-.trabajo img{
-    display: block;
+.trabajo-movimiento{
+    display: flex;
+    width: 30%;
+    height: 30%;
+    animation: recorrer var(--duracion) linear infinite alternate;
+}
+.trabajo-movimiento img{
+    flex: 0 0 100%;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    border-radius: 9px;
-    transition: transform 0.2s ease;
-    transform-origin: center;
+    object-fit: contain;
+}
+@keyframes recorrer{
+    to{
+        transform: translateX(var(--final));
+    }
+}
+.trabajo:hover .trabajo-movimiento{
+    animation-play-state: paused;
 }
 .trabajo img:hover{
     transform: scale(1.03);
-}
-.tarjeta-proyecto:nth-child(1) .trabajo{
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.2fr);
-}
-.tarjeta-proyecto:nth-child(1) .trabajo img{
-    aspect-ratio: 4 / 3;
-}
-.tarjeta-proyecto:nth-child(2) .trabajo,
-.tarjeta-proyecto:nth-child(3) .trabajo{
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-}
-.tarjeta-proyecto:nth-child(2) .trabajo img{
-    aspect-ratio: 4 / 5;
-}
-.tarjeta-proyecto:nth-child(3) .trabajo img{
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
-    background-color: #e7e8e3;
 }
 .tarjeta-proyecto h3{
     margin: 10px 12px 0;
@@ -86,18 +80,6 @@
     }
     .contenedor p{
         font-size: 1.5rem;
-    }
-    .tarjeta-proyecto:nth-child(2) .trabajo,
-        .tarjeta-proyecto:nth-child(3) .trabajo{
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .tarjeta-proyecto:nth-child(2) .trabajo img:nth-child(n + 4),
-        .tarjeta-proyecto:nth-child(3) .trabajo img:nth-child(n + 4){
-        display: none;
-    }
-    .tarjeta-proyecto:nth-child(2) .trabajo,
-        .tarjeta-proyecto:nth-child(3) .trabajo{
-        gap: 10px;
     }
     .tarjeta-proyecto h3{
         font-size: 1rem;
@@ -126,10 +108,10 @@
         gap: 30px;
     }
     .tarjeta-proyecto h3{
-        font-size: 1rem;
+        font-size: 0.8rem;
     }
     .tarjeta-proyecto p{
-        font-size: 0.85rem;
+        font-size: 0.6rem;
     }
 }
 

@@ -239,14 +239,14 @@ h2{
 .preguntas-intro h2{
     display: inline-block;
     color: #000000;
-    font-family: 'Unbounded', sans-serif;
+    font-family: "Unbounded";
     font-size: 3rem;
     letter-spacing: -2px;
     overflow-wrap: anywhere;
 }
 .preguntas-intro p{
     color: #686d66;
-    font-family: 'Manrope', sans-serif;
+    font-family: "Manrope";
     font-size: 1.2rem;
     line-height: 1.5;
 }
@@ -268,7 +268,7 @@ h2{
     justify-content: space-between;
     gap: 16px;
     color: #000000;
-    font-family: 'Manrope';
+    font-family: "Manrope";
     font-size: 1.5rem;
     font-weight: 700;
     text-align: left;
@@ -299,7 +299,7 @@ h2{
     border: 1px solid #dededb;
     border-radius: 0 0 10px 10px;
     align-items: center;
-    font-family: 'Manrope';
+    font-family: "Manrope";
     font-size: 1.2rem;
     color: #000;
     transition: 

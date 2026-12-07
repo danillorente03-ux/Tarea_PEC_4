@@ -221,14 +221,14 @@
 .preguntas-frecuentes h2{
     display: inline-block;
     color: #000000;
-    font-family: 'Unbounded';
+    font-family: "Unbounded";
     font-size: 3.75rem;
 }
 .preguntas-frecuentes p{
     max-width: 700px;
     color: #686d66;
-    font-family: 'Manrope';
-    font-size: 1.375rem;
+    font-family: "Manrope";
+    font-size: 1.2rem;
     line-height: 1.5;
 }
 .preguntas-lista{
@@ -249,7 +249,7 @@
     justify-content: space-between;
     gap: 16px;
     color: #000000;
-    font-family: 'Manrope';
+    font-family: "Manrope";
     font-size: 1.5rem;
     font-weight: 700;
     text-align: left;
@@ -280,7 +280,7 @@
     border: 1px solid #dededb;
     border-radius: 0 0 10px 10px;
     align-items: center;
-    font-family: 'Manrope';
+    font-family: "Manrope";
     font-size: 1.2rem;
     color: #000;
     transition: 
