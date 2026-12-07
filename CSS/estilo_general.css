@@ -38,7 +38,9 @@ nav ul{
 .abrir, .cerrar{
     display: none;
 }
-
+.color{
+    color: #d9ff00;
+}
 footer{
     width: 100%;
     height: 70dvh;
