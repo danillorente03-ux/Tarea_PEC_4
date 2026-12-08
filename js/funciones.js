@@ -12,9 +12,8 @@ const tarjetas = document.querySelectorAll(".item-pregunta")
 
 tarjetas.forEach((tarjeta) => {
   const boton = tarjeta.querySelector(".pregunta");
-
-  boton.addEventListener("click", () => {
-    tarjeta.classList.toggle("abierta");
+    boton.addEventListener("click", () => {
+      tarjeta.classList.toggle("abierta");
   });
 });
 
@@ -23,7 +22,6 @@ const pista = document.querySelector(".slide-estructura");
 const imagenes = document.querySelectorAll(".slide-muestras img");
 const anterior = document.querySelector(".anterior");
 const siguiente = document.querySelector(".siguiente");
-
 let indice = 0;
 
 function mostrarImagen() {
